@@ -9,8 +9,8 @@ After your instructor publishes the repository, open your terminal and run:
 ```bash
 git clone https://github.com/abrahamkeleta/business_project.git
 cd business_project
-python -m pip install -r requirements.txt
-python app.py
+python3 -m pip install -r requirements.txt
+python3 app.py
 ```
 
 If `python` does not work, use `python3` instead (or `py` on Windows).
